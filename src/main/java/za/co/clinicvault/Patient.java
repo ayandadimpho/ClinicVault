@@ -31,7 +31,7 @@ public class Patient{
     }
     
     public Long getId(){
-        return idd;
+        return id;
     }
 
     public String getNationalId(){
